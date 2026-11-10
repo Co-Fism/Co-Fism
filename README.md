@@ -1,7 +1,7 @@
 <h2>Learned</h2>
 <div align="center">
   <a  href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=ts,nodejs,express,git,mongodb,mysql&perline=6"/>  </a>
+<img src="https://skillicons.dev/icons?i=ts,nodejs,express,nest,git,mongodb,mysql&perline=6"/>  </a>
 </div>
 <h2>
   Learning...
