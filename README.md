@@ -8,11 +8,13 @@
 [Co-Fism/O-API](https://github.com/Co-Fism/O-API) is an experimental e-commerce backend built with TypeScript and NestJS. It is currently intended for development, integration testing, security testing, and engineering experimentation only.
 
 Recent engineering work includes:
-- Enterprise Product System integration.
-- Seller Application onboarding and verification, including business-profile-specific document rules, fail-closed malware scanning, private encrypted file storage, document review, and access auditing.
-- Monitoring Intelligence integrated with distributed monitoring, bounded evidence processing, identifier redaction, and safer error categorization.
-- Redis Streams coordination, fencing-aware monitoring writes, tamper-evident hash-chain evidence, and recovery/reliability test coverage.
+- Enterprise Product System integration, with dedicated master-product integration coverage.
+- Seller Application onboarding and verification, including four business-profile-specific document policies, strict validation, file-signature checks, image normalization, fail-closed ClamAV scanning, private encrypted persistent storage, independent document review, bounded upload admission, and sensitive-document access auditing.
+- Monitoring Intelligence integrated with distributed monitoring, bounded log/evidence processing, route-metadata grouping, identifier redaction, safer error categorization, and HTTPS enforcement for production AI-provider configuration.
+- Redis Streams coordination, ordered sequence assignment, fencing-aware monitoring writes, SHA-256 hash-chain evidence, JSONL projection rebuild/recovery, and multi-replica reliability test coverage.
 - Expanded CI coverage for monitoring, Enterprise Product, Seller Application security workflows, and live HTTP end-to-end tests.
+
+A detailed system overview, security boundaries, and known integrity limitations are documented in [O-API Experimental Systems](https://github.com/Co-Fism/O-API/blob/main/Docs/EXPERIMENTAL-SYSTEMS.md).
 
 These capabilities and passing automated tests are not evidence of production readiness. The project remains **testing-only** until its security, operational, deployment, and production-readiness requirements have been independently validated.
 
