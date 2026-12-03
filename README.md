@@ -16,6 +16,8 @@ Recent engineering work includes:
 
 These capabilities and passing automated tests are not evidence of production readiness. The project remains **testing-only** until its security, operational, deployment, and production-readiness requirements have been independently validated.
 
+The next consolidated milestone is proposed as **v0.30.0** (pre-1.0). The patch component is `0` because this is the initial proposed milestone version, not a patch release. The currently published version remains **v0.26.17** until an actual v0.30.0 release is created; this proposal does not create or imply a tag or GitHub Release.
+
 ## Learned
 <div align="center">
   <a href="https://skillicons.dev">
